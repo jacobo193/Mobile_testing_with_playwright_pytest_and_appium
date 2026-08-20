@@ -1,0 +1,7 @@
+platform_name: Android
+device_name: emulator-5554
+automation_name: UiAutomator2
+app_path: apps/Android.SauceLabs.Mobile.Sample.app.2.7.1.apk
+app_wait_activity: "*"
+app_wait_duration: 30000
+appium_server: http://127.0.0.1:4723
